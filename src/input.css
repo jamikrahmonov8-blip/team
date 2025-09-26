@@ -1,0 +1,7 @@
+@import "tailwindcss"; 
+
+@theme {
+  --breakpoint-xs: 30rem;
+  --breakpoint-xl: 510px;
+  --breakpoint-3xl: 120rem;
+}
